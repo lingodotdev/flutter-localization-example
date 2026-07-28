@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": {
+    "lib/l10n/de.arb": {
+      "sha256": "8cef043485059a6605bd5ea743a25cf3ff6c33a290f17282f9460b071dcf1a6b"
+    },
+    "lib/l10n/en.arb": {
+      "sha256": "257b7467561d1f69336b059d5f580dfc7dd5ebebf850b84f982af80d4532a8a9"
+    },
+    "lib/l10n/es.arb": {
+      "sha256": "cb0ad2c316064bfd0309a83f1fd23458af687f546ad7cab1d817bd84455737ff"
+    },
+    "lib/l10n/fr.arb": {
+      "sha256": "0aa2ce3a9c6bc2a4f49dcbed088db7d1bf4102c2442fea5681781b4a2d44a3ec"
+    }
+  }
+}

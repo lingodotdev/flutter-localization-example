@@ -1,0 +1,33 @@
+{
+  "@@locale": "en",
+  "appTitle": "Pocket",
+  "@appTitle": {
+    "description": "The application name, shown in the app bar."
+  },
+  "welcomeMessage": "Welcome back, {name}!",
+  "@welcomeMessage": {
+    "description": "Greeting shown on the home screen.",
+    "placeholders": {
+      "name": { "type": "String", "example": "Sam" }
+    }
+  },
+  "itemCount": "{count, plural, =0{No saved items yet} =1{1 saved item} other{{count} saved items}}",
+  "@itemCount": {
+    "description": "Number of items the user has saved.",
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Title of the settings screen."
+  },
+  "logout": "Log out",
+  "@logout": {
+    "description": "Label for the sign-out button."
+  },
+  "deleteConfirm": "Are you sure? This can't be undone.",
+  "@deleteConfirm": {
+    "description": "Confirmation shown before deleting an item."
+  }
+}

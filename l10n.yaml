@@ -1,0 +1,6 @@
+# Flutter gen_l10n configuration.
+# Uses locale-as-filename ARB naming (en.arb / es.arb / …) rather than the
+# app_en.arb default, so the Lingo.dev CLI derives target paths by filename.
+arb-dir: lib/l10n
+template-arb-file: en.arb
+output-localization-file: app_localizations.dart

@@ -1,0 +1,38 @@
+{
+  "@@locale": "es",
+  "appTitle": "Pocket",
+  "@appTitle": {
+    "description": "The application name, shown in the app bar."
+  },
+  "welcomeMessage": "¡Bienvenido de nuevo, {name}!",
+  "@welcomeMessage": {
+    "description": "Greeting shown on the home screen.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Sam"
+      }
+    }
+  },
+  "itemCount": "{count, plural, =0{Aún no hay elementos guardados} =1{1 elemento guardado} other{{count} elementos guardados}}",
+  "@itemCount": {
+    "description": "Number of items the user has saved.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsTitle": "Configuración",
+  "@settingsTitle": {
+    "description": "Title of the settings screen."
+  },
+  "logout": "Cerrar sesión",
+  "@logout": {
+    "description": "Label for the sign-out button."
+  },
+  "deleteConfirm": "¿Estás seguro? Esto no se puede deshacer.",
+  "@deleteConfirm": {
+    "description": "Confirmation shown before deleting an item."
+  }
+}
